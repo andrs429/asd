@@ -1,0 +1,146 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #eef1f5;
+    margin: 0;
+    padding: 30px 15px;
+    color: #222;
+}
+
+.contenedor {
+    max-width: 380px;
+    margin: 0 auto 25px;
+    background: #fff;
+    padding: 28px;
+    border-radius: 10px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+h1, h2 {
+    margin-top: 0;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    font-size: 14px;
+    font-family: inherit;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: 2px solid #2f6fed;
+    border-color: #2f6fed;
+}
+
+small {
+    display: block;
+    color: #c0392b;
+    min-height: 16px;
+    margin: 4px 0;
+    text-align: left;
+    font-size: 12px;
+}
+
+button {
+    background: #2f6fed;
+    color: #fff;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background: #1f57c4;
+}
+
+a {
+    color: #2f6fed;
+}
+
+.aprendices {
+    max-width: 1100px;
+    text-align: left;
+}
+
+.aprendices h2 {
+    margin-top: 20px;
+}
+
+.campos-aprendiz {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px 18px;
+}
+
+.campos-aprendiz label {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.campos-aprendiz input,
+.campos-aprendiz select,
+.campos-aprendiz textarea {
+    display: block;
+}
+
+.campos-aprendiz .campo-completo {
+    grid-column: 1 / -1;
+}
+
+.campos-aprendiz .aceptacion {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: normal;
+}
+
+.campos-aprendiz .aceptacion input {
+    width: auto;
+    margin: 0;
+}
+
+#mensajeAprendiz {
+    color: #2f6fed;
+}
+
+.tabla-contenedor {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+th, td {
+    padding: 8px;
+    border: 1px solid #d5d9df;
+    text-align: left;
+    vertical-align: top;
+}
+
+th {
+    background: #eef1f5;
+}
+
+@media (max-width: 600px) {
+    .campos-aprendiz {
+        grid-template-columns: 1fr;
+    }
+
+    .campos-aprendiz .campo-completo {
+        grid-column: auto;
+    }
+}
+

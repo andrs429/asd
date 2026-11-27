@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página de inicio</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <div class="contenedor">
+        <h1>Bienvenido</h1>
+        <h2 id="bienvenida"></h2>
+        <p>Has iniciado sesión correctamente.</p>
+        <button id="cerrarSesion">Cerrar sesión</button>
+    </div>
+
+    <main class="contenedor aprendices">
+        <h2>Registro de aprendices</h2>
+        <form id="formAprendiz">
+            <div class="campos-aprendiz">
+                <label>Nombres
+                    <input type="text" name="nombres" required>
+                </label>
+                <label>Apellidos
+                    <input type="text" name="apellidos" required>
+                </label>
+                <label>Tipo de documento
+                    <select name="tipoDocumento" required>
+                        <option value="">Seleccione</option>
+                        <option value="CC">Cédula de ciudadanía</option>
+                        <option value="TI">Tarjeta de identidad</option>
+                        <option value="CE">Cédula de extranjería</option>
+                        <option value="PEP">Permiso especial de permanencia</option>
+                    </select>
+                </label>
+                <label>Número de documento
+                    <input type="text" name="numeroDocumento" required>
+                </label>
+                <label>Fecha de nacimiento
+                    <input type="date" name="fechaNacimiento" required>
+                </label>
+                <label>Género
+                    <select name="genero" required>
+                        <option value="">Seleccione</option>
+                        <option value="Femenino">Femenino</option>
+                        <option value="Masculino">Masculino</option>
+                        <option value="Otro">Otro</option>
+                        <option value="Prefiero no decirlo">Prefiero no decirlo</option>
+                    </select>
+                </label>
+                <label>Correo electrónico
+                    <input type="email" name="correo" required>
+                </label>
+                <label>Teléfono
+                    <input type="tel" name="telefono" required>
+                </label>
+                <label>Dirección
+                    <input type="text" name="direccion" required>
+                </label>
+                <label>Ciudad
+                    <input type="text" name="ciudad" required>
+                </label>
+                <label>Programa de formación
+                    <input type="text" name="programa" required>
+                </label>
+                <label>Número de ficha
+                    <input type="text" name="ficha" required>
+                </label>
+                <label>Jornada
+                    <select name="jornada" required>
+                        <option value="">Seleccione</option>
+                        <option value="Diurna">Diurna</option>
+                        <option value="Nocturna">Nocturna</option>
+                        <option value="Mixta">Mixta</option>
+                        <option value="Virtual">Virtual</option>
+                    </select>
+                </label>
+                <label>Fecha de ingreso
+                    <input type="date" name="fechaIngreso" required>
+                </label>
+                <label class="campo-completo">Observaciones
+                    <textarea name="observaciones" rows="3" required></textarea>
+                </label>
+                <label class="aceptacion campo-completo">
+                    <input type="checkbox" name="aceptaTratamiento" value="Sí" required>
+                    Acepto el tratamiento de mis datos personales.
+                </label>
+            </div>
+            <button type="submit">Registrar</button>
+            <p id="mensajeAprendiz" role="status"></p>
+        </form>
+
+        <h2>Aprendices registrados</h2>
+        <div class="tabla-contenedor">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nombres</th>
+                        <th>Apellidos</th>
+                        <th>Tipo de documento</th>
+                        <th>Número de documento</th>
+                        <th>Fecha de nacimiento</th>
+                        <th>Género</th>
+                        <th>Correo electrónico</th>
+                        <th>Teléfono</th>
+                        <th>Dirección</th>
+                        <th>Ciudad</th>
+                        <th>Programa de formación</th>
+                        <th>Número de ficha</th>
+                        <th>Jornada</th>
+                        <th>Fecha de ingreso</th>
+                        <th>Observaciones</th>
+                        <th>Tratamiento de datos</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody id="tablaAprendices"></tbody>
+            </table>
+        </div>
+    </main>
+
+    <script src="js/inicio.js"></script>
+</body>
+</html>
